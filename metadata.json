@@ -1,0 +1,10 @@
+{
+  "name": "HOMEGUARD AI",
+  "description": "Intelligent Home Security — Local acoustic buzzing detection and suspicious activity alert monitor designed by Pardhu.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
